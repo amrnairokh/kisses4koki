@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>بوسات لا نهائية 💋</title>
+  <style>
+    body {
+      background-color: #ffebf0;
+      overflow: hidden;
+      margin: 0;
+      height: 100vh;
+      width: 100vw;
+      position: relative;
+      font-size: 30px;
+      font-family: sans-serif;
+    }
+    .kiss {
+      position: absolute;
+      font-size: 2rem;
+      animation: float 5s linear infinite;
+    }
+    @keyframes float {
+      from { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+      to { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <script>
+    function createKiss() {
+      const kiss = document.createElement("div");
+      kiss.className = "kiss";
+      kiss.textContent = "💋";
+      kiss.style.left = Math.random() * 100 + "vw";
+      kiss.style.animationDuration = (2 + Math.random() * 3) + "s";
+      kiss.style.fontSize = (1 + Math.random() * 2) + "rem";
+      document.body.appendChild(kiss);
+      setTimeout(() => kiss.remove(), 5000);
+    }
+    setInterval(createKiss, 100);
+  </script>
+</body>
+</html>
+
+
